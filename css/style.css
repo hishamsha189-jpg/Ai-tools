@@ -1,0 +1,19 @@
+.wrapper{
+    width: 90%;
+    margin: 0 auto;
+}
+
+body {
+    font-family: "Urbanist", sans-serif;
+}
+
+.home{
+    background-image:url(../images/home-bg.png)
+}
+.head1{
+    background: linear-gradient(to bottom,#4E4BE4,#E862FE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
